@@ -13,6 +13,10 @@
 
 <br>
 
+## ERD다이어그램
+![image](https://user-images.githubusercontent.com/97210509/212833058-b11ddb38-f272-4c54-a0eb-a72f9f7fc2e5.png)
+<br>
+
 ![image](https://user-images.githubusercontent.com/97210509/212832775-2c77b7b0-9aec-41c4-9b1d-ae46e35d27c3.png)
 <br> 게시물 작성화면
 
